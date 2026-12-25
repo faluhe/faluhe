@@ -4,7 +4,7 @@
 </p>
  
 
-##  I'm Farrukh,  an iOS Engineer  
+##  I'm Farrukh,  Senior iOS Engineer  
 
 <br>
 
